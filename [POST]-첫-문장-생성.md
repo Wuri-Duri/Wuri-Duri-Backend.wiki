@@ -46,7 +46,7 @@
 
 <b>< Success >
 
-```javascript
+```json
 {
     "status": 200,
     "success": true,
