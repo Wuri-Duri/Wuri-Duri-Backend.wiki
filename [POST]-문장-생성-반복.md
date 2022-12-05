@@ -3,7 +3,9 @@
 <br>
 <br>
 
-이미지는 뷰 나오면 추가 예정
+<p align="center">
+  <img width="50%" src="https://user-images.githubusercontent.com/55133871/205631347-064b0ec4-97a6-48f2-86e6-27861cbbb40e.png">
+</p>
 
 <br>
 <br>
