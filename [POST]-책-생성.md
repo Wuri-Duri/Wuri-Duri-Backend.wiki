@@ -56,6 +56,7 @@
 {
     "status": 200,
     "success": true,
+    "message": "통신에 성공했습니다.",
     "data": INT
 }
 ```
