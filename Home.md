@@ -1,1 +1,2 @@
-Welcome to the Wuri-Duri-Backend wiki!
+## 🐥Base_url🐥 : http://52.79.115.87:3000
+#### 우리두리의 서버 API 위키입니다. 목차에서 필요한 API 이름을 클릭하세요!
