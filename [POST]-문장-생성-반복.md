@@ -25,12 +25,14 @@
 
 ```json
 {
+    "bookIdx" : INT,
     "inputSentence" : STRING
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* inputSentence: KoGPT에 보낼 input 문장 (누적)
+* bookIdx: 첫문장 생성 결과로 받은 책 고유 번호
+* inputSentence: KoGPT에 보낼 사용자의 input 문장 (누적)
 
 
 <br>
