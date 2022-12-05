@@ -25,6 +25,7 @@
 
 ```json
 {
+    "userIdx" : 1,
     "numOfPeople" : INT,
     "backgroundPlace" : STRING,
     "lengthOfBook" : INT
@@ -32,6 +33,7 @@
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+* userIdx: 유저 고유 번호. 우선 지금은 1로 보내주세요!
 * numOfPeople: 등장인물 선택 수 (데모 버전은 1~2만 가능)
 * backgroundPlace : 장소
 * lengthOfBook : 책 길이(반복 횟수)
@@ -52,13 +54,8 @@
     "success": true,
     "message": "통신에 성공했습니다.",
     "data": {
-        "characters": [
-            "앨리스",
-            "백설공주"
-        ],
-        "length": 10,
-        "background": "산 속 오두막",
-        "firstSentence": "어느 한 마을에 앨리스가 살았어요. 하루는 앨리스는 백설공주를 만나러 산 속 오두막에 갔어요."
+        "bookIdx": 16,
+        "firstSentence": "어느 한 마을에 백설공주가 살았어요. 백설공주는 ́굉장히 멋진 자동차를 가졌어요. 하루는 백설공주는 앨리스를 만나러 산 속 오두막에 갔어요."
     }
 }
 ```
