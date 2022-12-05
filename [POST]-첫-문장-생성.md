@@ -59,6 +59,8 @@
     }
 }
 ```
+* bookIdx : 생성된 책 고유 번호
+* firstSentence : 생성된 첫 문장
 
 
 **ㅤ**
