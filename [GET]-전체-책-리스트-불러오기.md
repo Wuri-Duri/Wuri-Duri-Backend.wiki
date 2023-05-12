@@ -4,15 +4,16 @@
 <br>
 
 <p align="center">
-  <img width="50%" src="https://user-images.githubusercontent.com/55133871/205631339-39562479-b4b3-441d-9223-9c09ff522c6d.png">
+  <img width="50%" src="https://github.com/Wuri-Duri/Wuri-Duri-Backend/assets/55133871/43474c17-e9b5-4ce0-a2e3-7508a7e3a2d0.png">
 </p>
+
 
 <br>
 <br>
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /fairytale/main/:user_idx | 메인 뷰 진입 시 사용자가 만든 전체 책 리스트 출력 |
+|  GET   | /fairytale/main/:user_idx | 내 서재 진입 시 사용자가 만든 전체 책 리스트 출력 |
 
 <br>
 <br>
@@ -48,21 +49,19 @@
 {
     "status": 200,
     "success": true,
-    "message": "통신에 성공했습니다.",
+    "message": "티켓 리스트 정보를 불러왔습니다.",
     "data": [
         {
             "id": 16,
-            "title": "책 제목",
-            "length": 10,
-            "characters": "백설공주,앨리스",
-            "background": "산 속 오두막"
+            "title": "바다로 간 피터팬",
+            "length": 14,
+            "coverImage":"https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/1.png"
         },
         {
-            "id": 18,
-            "title": "책 제목 예시2",
-            "length": 20,
-            "characters": "신데렐라,헨젤",
-            "background": "깊은 바닷속"
+            "id": 21,
+            "title": "닌자 인어공주",
+            "length": 10,
+            "coverImage":"https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/11.png"
         }
     ]
 }
