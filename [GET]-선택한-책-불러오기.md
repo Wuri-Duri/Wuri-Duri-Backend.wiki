@@ -1,16 +1,16 @@
-## [GET] 특정 책 내용 불러오기
+## [GET] 선택한 책 불러오기
 
 <br>
 <br>
 
-이미지는 뷰 나오면 추가 예정
+![book](https://github.com/Motiiv/motiiv-front/assets/55133871/025454b2-cfc5-4fa2-8a45-9ae041c3cf03)
 
 <br>
 <br>
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /fairytale/book/:book_idx | 메인 뷰에서 책 클릭 시 해당 책의 전체 문장 불러오기 |
+|  GET   | /fairytale/book/:book_idx | 내 서재에서 티켓 클릭 시 해당 책 정보 불러오기 |
 
 <br>
 <br>
@@ -31,7 +31,7 @@
 
 | key       | 설명             | 타입 | 비고     |
 | --------- | ---------------- | ---- | -------- |
-| :book_idx | 책 고유번호 | INT  | NOT NULL |
+| :book_idx | 책 고유 번호 | INT  | NOT NULL |
 
 <br>
 <br>
