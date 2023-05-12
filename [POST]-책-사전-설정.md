@@ -51,11 +51,12 @@
     "status": 200,
     "success": true,
     "message": "통신에 성공했습니다.",
-    "data": 1
+    "data": {
+       "book_id" : 1
+       "length" : 10
+    }
 }
 ```
-
-* data에는 생성된 book_id가 반환됩니다.
 
 **
 
