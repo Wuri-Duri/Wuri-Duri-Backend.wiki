@@ -3,16 +3,14 @@
 <br>
 <br>
 
-<p align="center">
-  <img width="50%" src="https://user-images.githubusercontent.com/55133871/205631347-064b0ec4-97a6-48f2-86e6-27861cbbb40e.png">
-</p>
+![making](https://github.com/Wuri-Duri/Wuri-Duri-Backend/assets/55133871/739d0eda-6236-49fa-9572-d833b4479142)
 
 <br>
 <br>
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /fairytale/create/others | 동화 창작 - 두 번째 이후 ~ 마지막 문장 생성 |
+|  POST  | /fairytale/create | 동화 창작 - 릴레이 창작 |
 
 
 
@@ -27,14 +25,14 @@
 
 ```json
 {
-    "bookIdx" : INT,
-    "inputSentence" : STRING
+    "bookId" : INT,
+    "inputSentence" : STRING,
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* bookIdx: 첫문장 생성 결과로 받은 책 고유 번호
-* inputSentence: KoGPT에 보낼 사용자의 input 문장 (누적)
+* bookId: 사전 설정 후 얻은 책 고유 번호
+* inputSentence: Hyperclova에 보낼 사용자의 input 문장 (누적)
 
 
 <br>
@@ -51,12 +49,24 @@
     "status": 200,
     "success": true,
     "message": "통신에 성공했습니다.",
-    "data": "신데렐라는 라푼젤을 보고 반해버리고 말았어요."
+    "data": {
+      "q_type" : INT,
+      "created_text": "신데렐라는 라푼젤을 보고 반해버리고 말았어요. (AI 제작 문장)"
+      "options" : [
+        "q_type이 3일 경우",
+        "다음과 같은 보기들이 함께 전송됩니다.",
+        "3이 아닐 경우 빈 배열"
+      ]
+    }
 }
 ```
+* q_type
+  - 1 : 일반적인 릴레이 창작
+  - 2 : 질문에 답변하기
+  - 3 : 보기 중 하나 선택하기
 
 
-**ㅤ**
+**
 
 <br>
 
@@ -72,12 +82,12 @@
 }
 ```
 
-2. KoGPT 오류
+2. HyperClova 오류
 ```json
 {
     "status": 500,
     "success": false,
-    "message": "KoGPT API와 통신 중에 오류가 발생했습니다"
+    "message": "HyperClova API와 통신 중에 오류가 발생했습니다"
 }
 ```
 
