@@ -50,13 +50,13 @@
     "message": "티켓 리스트 정보를 불러왔습니다.",
     "data": [
         {
-            "id": 16,
+            "idx": 16,
             "title": "바다로 간 피터팬",
             "length": 14,
             "coverImage":"https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/1.png"
         },
         {
-            "id": 21,
+            "idx": 21,
             "title": "닌자 인어공주",
             "length": 10,
             "coverImage":"https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/11.png"
