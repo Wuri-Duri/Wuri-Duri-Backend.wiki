@@ -25,14 +25,14 @@
 
 ```json
 {
-    "bookId" : INT
+    "ticketIdx" : INT
     "title" : "STRING"
     "coverImage" : IMG FILE
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* bookId: 책 고유 번호
+* ticketIdx: 책 고유 번호
 * title: 사용자에게 입력 받은 책 제목
 * coverImage : 사용자가 고른 커버 이미지
 
@@ -50,8 +50,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "통신에 성공했습니다.",
-    "data": true
+    "message": "티켓 커버 정보를 등록했습니다.",
 }
 ```
 
