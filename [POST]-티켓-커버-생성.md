@@ -26,7 +26,7 @@
 ```json
 {
     "bookId" : INT
-    "title" : STRING
+    "title" : "STRING"
     "coverImage" : IMG FILE
 }
 ```
