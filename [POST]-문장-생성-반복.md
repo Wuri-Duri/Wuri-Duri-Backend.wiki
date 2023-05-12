@@ -26,14 +26,15 @@
 ```json
 {
     "bookId" : INT,
-    "inputSentence" : STRING,
+    "inputSentence" : "STRING",
+    "pageColor" : "STRING"
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 * bookId: 사전 설정 후 얻은 책 고유 번호
 * inputSentence: Hyperclova에 보낼 사용자의 input 문장 (누적)
-
+* pageColor: 컬러가 생성되는 턴에서는 컬러코드(헥사) 값을 함께 보내주세요.
 
 <br>
 <br>
