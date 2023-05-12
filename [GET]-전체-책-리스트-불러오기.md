@@ -3,9 +3,7 @@
 <br>
 <br>
 
-<p align="center">
-  <img width="50%" src="https://github.com/Wuri-Duri/Wuri-Duri-Backend/assets/55133871/43474c17-e9b5-4ce0-a2e3-7508a7e3a2d0.png">
-</p>
+![main](https://github.com/Wuri-Duri/Wuri-Duri-Backend/assets/55133871/cd1b5d8c-62c2-4a4c-9b3c-096d85ea27cf)
 
 
 <br>
