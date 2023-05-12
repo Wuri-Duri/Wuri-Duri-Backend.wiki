@@ -1,9 +1,9 @@
-## [POST] 책 생성 완료
+## [POST] 티켓 커버 생성
 
 <br>
 <br>
 
-이미지는 뷰 나오면 추가 예정
+![ex](https://github.com/Wuri-Duri/Wuri-Duri-Backend/assets/55133871/f3035d34-d4a8-492b-986f-9d8a356ec6fa)
 
 <br>
 <br>
@@ -25,14 +25,16 @@
 
 ```json
 {
-    "bookIdx" : 16,
-    "title" : "책 제목"
+    "bookId" : INT
+    "title" : STRING
+    "coverImage" : IMG FILE
 }
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-* bookIdx: 책 고유 번호
-* title: 사용자에게 입력받은 책 제목
+* bookId: 책 고유 번호
+* title: 사용자에게 입력 받은 책 제목
+* coverImage : 사용자가 고른 커버 이미지
 
 
 <br>
@@ -56,7 +58,7 @@
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 
 
-**ㅤ**
+**
 
 <br>
 
