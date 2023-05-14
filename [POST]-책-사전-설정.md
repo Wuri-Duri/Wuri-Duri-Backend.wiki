@@ -25,7 +25,7 @@
 
 ```json
 {
-   "userIdx" : 1,
+    "userIdx" : 1,
     "characters" : ["STRING", "STRING", "STRING"],
     "bgPlace" : "STRING",
     "length" : INT (10 or 14 or 18)
