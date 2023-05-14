@@ -25,6 +25,7 @@
 
 ```json
 {
+   "userIdx" : 1,
     "characters" : ["STRING", "STRING", "STRING"],
     "bgPlace" : "STRING",
     "length" : INT (10 or 14 or 18)
@@ -32,9 +33,10 @@
 ```
 
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+* userIdx: 사용자 고유번호
 * characters: 뽑기 결과로 나온 캐릭터 이름 1~3개가 담긴 배열
 * bgPlace: 사용자가 선택한 배경 장소
-* length : 사용자가 선택한 책 길이
+* length: 사용자가 선택한 책 길이
 
 
 <br>
