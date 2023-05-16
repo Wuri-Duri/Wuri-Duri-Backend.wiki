@@ -24,7 +24,7 @@
 
 ```json
 {
-    "ticket_idx" : INT,
+    "ticketIdx" : INT,
     "text" : "STRING",
     "img" : "STRING"
 }
