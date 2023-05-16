@@ -3,14 +3,14 @@
 <br>
 <br>
 
-![book](https://github.com/Motiiv/motiiv-front/assets/55133871/025454b2-cfc5-4fa2-8a45-9ae041c3cf03)
+![reading](https://github.com/Wuri-Duri/Frontend/assets/55133871/8a3c036e-c393-48ea-8aad-96110189c846)
 
 <br>
 <br>
 
 | Method |     URL      |                    기능                    |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /fairytale/book/:book_id | 내 서재에서 티켓 클릭 시 해당 책 정보 불러오기 |
+|  GET   | /fairytale/book/:ticket_id | 내 서재에서 티켓 클릭 시 해당 책 정보 불러오기 |
 
 <br>
 <br>
@@ -31,7 +31,7 @@
 
 | key       | 설명             | 타입 | 비고     |
 | --------- | ---------------- | ---- | -------- |
-| :book_id | 책 고유 번호 | INT  | NOT NULL |
+| :ticket_id | 티켓 고유 번호 | INT  | NOT NULL |
 
 <br>
 <br>
@@ -46,17 +46,16 @@
 {
     "status": 200,
     "success": true,
-    "message": "통신에 성공했습니다.",
+    "message": "책 내용을 불러왔습니다.",
     "data": [
         {
-            "sentences": "어느 한 마을에 신데렐라가 살았어요. 신데렐라는 ́칠흙같이 까만 눈동자를 가진 소녀였어요. 하루는 신데렐라는 헨젤을 만나러 깊은 바닷속에 갔어요."
+            "img" : "https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/1.png"
+            "text": "피터팬은 할머니께 여쭤봤어요. 할머니, 우리 꼬막을 잡으러 가면 안 돼요?"
         },
         {
-            "sentences": "원래 라푼젤은 왕자와 결혼하기로 약속했던 공주였어요."
+            "img" : "https://wuri-duri-server.s3.ap-northeast-2.amazonaws.com/images/2.png"
+            "text": "마을은 아주 평화로웠습니다."
         },
-        {
-            "sentences": "하지만 자신이 마녀라고 거짓말을 한 라푼젤은 왕자와 결혼하기를 거부하고 탑에 갇힌 채 탑 속에서만 살게 됩니다."
-        }
     ]
 }
 ```
