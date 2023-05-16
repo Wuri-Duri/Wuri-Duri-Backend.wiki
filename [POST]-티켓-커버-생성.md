@@ -10,7 +10,7 @@
 
 | Method |  URL   |                    기능                     |
 | :----: | :-----: | :-----------------------------------------: |
-|  POST  | /fairytale/createcover | 동화 창작 - 책 생성 완료 |
+|  POST  | /fairytale/cover | 동화 창작 - 책 생성 완료 |
 
 
 
