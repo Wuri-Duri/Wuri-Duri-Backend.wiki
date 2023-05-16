@@ -48,7 +48,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "내용을 서버에 저장했습니다.",
+    "message": "새로운 페이지를 저장했습니다.",
     "data": true
 }
 ```
