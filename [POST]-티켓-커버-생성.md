@@ -27,7 +27,7 @@
 {
     "ticketIdx" : INT
     "title" : "STRING"
-    "coverImage" : IMG FILE
+    "coverImage" : "STRING"
 }
 ```
 
